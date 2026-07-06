@@ -1,4 +1,3 @@
-package com.bloodfinder.bloodfinder.security;
 
 import java.util.List;
 import org.springframework.context.annotation.Bean;
